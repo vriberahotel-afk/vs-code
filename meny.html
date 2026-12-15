@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Современное Меню</title>
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --text-main: #f5f5f5;
+            --text-muted: #a0a0a0;
+            --accent: #d4af37;
+            --font-main: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #333;
+        }
+        header h1 {
+            color: var(--accent);
+            font-size: 2.5em;
+            letter-spacing: 2px;
+            margin: 0;
+        }
+        .menu-section {
+            margin-bottom: 50px;
+        }
+        .menu-section h2 {
+            font-size: 1.8em;
+            color: var(--accent);
+            border-bottom: 1px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+        .menu-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .menu-item {
+            background-color: var(--card-bg);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .menu-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+        .menu-item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            background-color: #333;
+        }
+        .item-info {
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            flex-grow: 1;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 10px;
+        }
+        .item-header h3 {
+            margin: 0;
+            font-size: 1.2em;
+            flex: 1;
+            padding-right: 10px;
+        }
+        .price {
+            color: var(--accent);
+            font-weight: bold;
+            font-size: 1.2em;
+            white-space: nowrap;
+        }
+        .description {
+            color: var(--text-muted);
+            font-size: 0.9em;
+            line-height: 1.4;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>МЕНЮ</h1>
+</header>
+
+<!-- СЭНДВИЧИ -->
+<section class="menu-section">
+    <h2>Сэндвичи</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сэндвич+с+куриным+филе" alt="Сэндвич с куриным филе">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сэндвич с куриным филе <small>250 гр.</small></h3>
+                    <span class="price">320 руб.</span>
+                </div>
+                <p class="description">Куриное филе, соус цезарь, томаты, салат айсберг, багет</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сэндвич+с+семгой" alt="Сэндвич с семгой">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сэндвич с семгой и сыром <small>250 гр.</small></h3>
+                    <span class="price">320 руб.</span>
+                </div>
+                <p class="description">Семга слабосоленая, сыр творожный, огурцы, салат айсберг, багет</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сэндвич+с+ветчиной" alt="Сэндвич с ветчиной">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сэндвич с ветчиной и сыром <small>250 гр.</small></h3>
+                    <span class="price">320 руб.</span>
+                </div>
+                <p class="description">Ветчина, сыр, томаты, салат айсберг, багет</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Чизбургер" alt="Чизбургер">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Чизбургер <small>280 гр.</small></h3>
+                    <span class="price">380 руб.</span>
+                </div>
+                <p class="description">Бургер с котлетой из мраморной говядины, сыром чеддер, соусом барбекю, свежими овощами, булочкой с кунжутом</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ХОЛОДНЫЕ ЗАКУСКИ -->
+<section class="menu-section">
+    <h2>Холодные закуски</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Фруктовое+ассорти" alt="Ассорти фруктовое">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Ассорти фруктовое <small>500 гр.</small></h3>
+                    <span class="price">480 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сырное+плато" alt="Сырное плато">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сырное плато <small>150/100/50 гр.</small></h3>
+                    <span class="price">590 руб.</span>
+                </div>
+                <p class="description">Сырно-мясное плато с медом, орехами, виноградом</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Мясное+ассорти" alt="Ассорти мясное">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Ассорти мясное <small>180/50 гр.</small></h3>
+                    <span class="price">610 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Птичья+грудка" alt="Птичья грудка с томатами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Птичья грудка с томатами <small>200/50 гр.</small></h3>
+                    <span class="price">380 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Форель+собственного+посола" alt="Форель собственного посола">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Форель собственного посола <small>100/50/40 гр.</small></h3>
+                    <span class="price">590 руб.</span>
+                </div>
+                <p class="description">Ассорти из свежих овощей, зелени, оливок, маслин, лимона</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- САЛАТЫ -->
+<section class="menu-section">
+    <h2>Салаты</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Теплый+салат+с+телятиной" alt="Теплый салат с телятиной">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Теплый салат с телятиной <small>250 гр.</small></h3>
+                    <span class="price">370 руб.</span>
+                </div>
+                <p class="description">Телятина, черри, салат микс, соус цезарь, пармезан</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Цезарь+с+курицей" alt="Цезарь с курицей">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Цезарь с курицей <small>250 гр.</small></h3>
+                    <span class="price">420 руб.</span>
+                </div>
+                <p class="description">Куриное филе, салат романо, черри, соус цезарь, пармезан</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Салат+с+баклажанами" alt="Салат с рулетиками из баклажанов">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Салат с рулетиками из баклажанов <small>250 гр.</small></h3>
+                    <span class="price">420 руб.</span>
+                </div>
+                <p class="description">Баклажаны, сыр, чеснок, соус, грецкий орех, салат микс</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Цезарь+с+креветками" alt="Цезарь с креветками">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Цезарь с креветками <small>250 гр.</small></h3>
+                    <span class="price">640 руб.</span>
+                </div>
+                <p class="description">Креветки, салат романо, черри, соус цезарь, пармезан</p>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Морской+салат" alt="Морской салат">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Морской салат <small>250 гр.</small></h3>
+                    <span class="price">640 руб.</span>
+                </div>
+                <p class="description">Мидии, креветки, осьминог, салат микс, лимон, соус цитрусовый</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ПЕРВЫЕ БЛЮДА -->
+<section class="menu-section">
+    <h2>Первые блюда</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Суп-лапша+с+курицей" alt="Суп-лапша с курицей">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Суп-лапша с курицей <small>400 гр.</small></h3>
+                    <span class="price">370 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Борщ+с+говядиной" alt="Борщ с говядиной и сметаной">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Борщ с говядиной и сметаной <small>400/30 гр.</small></h3>
+                    <span class="price">400 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Солянка+мясная" alt="Солянка мясная">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Солянка мясная <small>400/50/10/5 гр.</small></h3>
+                    <span class="price">490 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Уха" alt="Уха">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Уха <small>400 гр.</small></h3>
+                    <span class="price">590 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Том+Ям" alt="Том Ям с морепродуктами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Том Ям с морепродуктами <small>400/50/25 гр.</small></h3>
+                    <span class="price">620 руб.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ГОРЯЧИЕ БЛЮДА -->
+<section class="menu-section">
+    <h2>Горячие блюда</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Курица+с+грибами" alt="Курица с грибами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Курица с грибами в сливочном соусе <small>300/150 гр.</small></h3>
+                    <span class="price">370 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Котлета+куриная" alt="Котлета куриная с сыром">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Котлета куриная с сыром на картофельном пюре с шампиньонами <small>100/50/100 гр.</small></h3>
+                    <span class="price">390 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Барабулька" alt="Жареная черноморская барабулька">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Жареная черноморская барабулька <small>200 гр.</small></h3>
+                    <span class="price">510 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Филе+судака" alt="Филе судака с овощами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Филе судака с овощами <small>180/100/75/150 гр.</small></h3>
+                    <span class="price">570 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Кальмар+с+рисом" alt="Кальмар с рисом">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Кальмар с рисом <small>150/150/75/150 гр.</small></h3>
+                    <span class="price">630 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Филе+форели" alt="Филе форели на пару">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Филе форели на пару с соусом кокос-манго <small>120/50/150 гр.</small></h3>
+                    <span class="price">1090 руб.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ПАСТА -->
+<section class="menu-section">
+    <h2>Паста</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Фетучини" alt="Фетучини с курицей и грибами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Фетучини с курицей и грибами в сливочном соусе <small>280 гр.</small></h3>
+                    <span class="price">490 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Карбонара" alt="Карбонара">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Карбонара <small>250 гр.</small></h3>
+                    <span class="price">550 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Дон-Маро" alt="Дон-Маро">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Дон-Маро <small>300 гр.</small></h3>
+                    <span class="price">690 руб.</span>
+                </div>
+                <p class="description">Спагетти с тигровыми креветками, мидиями, кальмарами, черри в томатном соусе</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ГАРНИРЫ -->
+<section class="menu-section">
+    <h2>Гарниры</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Картофельное+пюре" alt="Картофельное пюре">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Картофельное пюре со сливочным маслом <small>150 гр.</small></h3>
+                    <span class="price">180 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Рис+Басами" alt="Рис Басами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Рис Басами <small>150 гр.</small></h3>
+                    <span class="price">180 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Спагетти" alt="Спагетти отварные">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Спагетти отварные <small>150 гр.</small></h3>
+                    <span class="price">220 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Картофель+айдахо" alt="Картофель айдахо-деревенский">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Картофель айдахо-деревенский <small>150 гр.</small></h3>
+                    <span class="price">220 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Картофель+фри" alt="Картофель фри">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Картофель фри <small>150 гр.</small></h3>
+                    <span class="price">220 руб.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ПИЦЦА -->
+<section class="menu-section">
+    <h2>Пицца</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Маргарита" alt="Маргарита">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Маргарита <small>450 гр.</small></h3>
+                    <span class="price">480 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=С+курицей+и+грибами" alt="С курицей и грибами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>С курицей и грибами <small>500 гр.</small></h3>
+                    <span class="price">550 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Жюльен" alt="Жюльен">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Жюльен <small>500 гр.</small></h3>
+                    <span class="price">590 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Пепперони" alt="Пепперони">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Пепперони <small>450 гр.</small></h3>
+                    <span class="price">580 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сырная" alt="Сырная">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сырная <small>500 гр.</small></h3>
+                    <span class="price">580 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=С+ветчиной+и+грибами" alt="С ветчиной и грибами">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>С ветчиной и грибами <small>500 гр.</small></h3>
+                    <span class="price">590 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Гавайская" alt="Гавайская">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Гавайская <small>500 гр.</small></h3>
+                    <span class="price">690 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Четыре+сыра" alt="Четыре сыра">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Четыре сыра <small>450 гр.</small></h3>
+                    <span class="price">690 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Мясная" alt="Мясная">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Мясная <small>500 гр.</small></h3>
+                    <span class="price">690 руб.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- СОУСЫ -->
+<section class="menu-section">
+    <h2>Соусы</h2>
+    <div class="menu-grid">
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Тартар" alt="Тартар">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Тартар <small>50 гр.</small></h3>
+                    <span class="price">70 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сырный" alt="Сырный">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сырный <small>50 гр.</small></h3>
+                    <span class="price">70 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Кисло-сладкий" alt="Кисло-сладкий">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Кисло-сладкий <small>50 гр.</small></h3>
+                    <span class="price">70 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Кетчуп" alt="Кетчуп">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Кетчуп <small>50 гр.</small></h3>
+                    <span class="price">70 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Сметана" alt="Сметана">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Сметана <small>50 гр.</small></h3>
+                    <span class="price">70 руб.</span>
+                </div>
+            </div>
+        </div>
+        <div class="menu-item">
+            <img src="https://via.placeholder.com/300x200?text=Чесночный" alt="Чесночный">
+            <div class="item-info">
+                <div class="item-header">
+                    <h3>Чесночный <small>50 гр.</small></h3>
+                    <span class="price">70 руб.</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+</body>
+</html>
